@@ -40,7 +40,7 @@ const Header = () => {
 
   return (
     <>
-      <header className="border-b border-[rgba(128,128,128,0.2)] py-4">
+      <header className="border-b border-[rgba(128,128,128,0.2)] h-25 flex items-center justify-center">
         <div className="radial-gradient h-full w-full absolute left-0 top-0 z-[-1] opacity-[0.15]"></div>
         <nav className="container flex items-center justify-between gap-5">
           {/* logo */}
