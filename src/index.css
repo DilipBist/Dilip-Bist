@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary-bg: #0F0715;
+    --color-secondary-bg: radial-gradient(#8750f7 0%, #2a1454 51%, #0F0715 100%);
+    --color-button-bg: linear-gradient(to right, #8750f7 50%, #2a1454 100%, #8750f7 0%);
+    --color-text-gradient: linear-gradient(to right, #8750f7, #ffffff);
+    --color-border: #8750f7;
+    --color-bg-gradient: linear-gradient(to right, rgba(42, 20, 84, 0.1) 50%, rgba(136, 80, 247, 0.5));
+    --color-input-bg: #140C1C;
+    --color-responsive-bg: #2A1454;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
