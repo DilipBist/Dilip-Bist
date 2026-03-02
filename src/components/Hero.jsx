@@ -8,7 +8,7 @@ import { IoLogoLinkedin } from "react-icons/io5";
 const Hero = () => {
   return (
     <>
-      <div className="container py-20 md:py-10 flex items-center h-auto lg:min-h-[calc(110vh-185px)] lg:max-h-200 w-full overflow-hidden">
+      <div className="container py-20 mt-25 md:py-10 flex items-center h-auto lg:min-h-[calc(110vh-185px)] lg:max-h-200 w-full overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-8 lg:gap-10 items-center justify-between w-full">
           <div className="w-full text-base lg:text-xl">
             <p className="mb-3">Hello I am Dilip Bist</p>

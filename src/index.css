@@ -42,9 +42,7 @@ body {
 .bg-liner-g{
     background: linear-gradient(to right, rgba(42, 20, 84, 0.1) 50%, rgba(136, 80, 247, 0.5));
 }
-.text-gradient {
-    color: linear-gradient(to right, #8750f7, #ffffff);
-}
+
 
 .font-playfair {
     font-family: "Playfair", serif !important;

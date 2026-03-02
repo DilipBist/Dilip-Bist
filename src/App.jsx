@@ -14,8 +14,10 @@ const App = () => {
         <Header />
         <Hero />
         {/* ======= Skills section ============ */}
-        <section>
-          <h3>Skills Section</h3>
+        <section className="py-15 lg:py-40 bg-liner-g">
+          <div className="container">
+            <h3 className="text-[clamp(44px,5vw,68px)] font-bold text-center ">Skills</h3>
+          </div>
         </section>
         {/* ======= Skills section ============ */}
         {/* ============= Projects Section ============== */}
@@ -41,7 +43,7 @@ const App = () => {
         </div>
         {/* *********** Contact section ************ */}
 
-        <Footer/>
+        <Footer />
       </div>
     </>
   );
