@@ -6,6 +6,8 @@ import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import SkillCard from "./components/SkillCard";
+import { skills } from "./data/skills";
 
 const App = () => {
   return (
@@ -14,9 +16,16 @@ const App = () => {
         <Header />
         <Hero />
         {/* ======= Skills section ============ */}
-        <section className="py-15 lg:py-40 bg-liner-g">
+        <section className="py-15 lg:py-25 bg-liner-g">
           <div className="container">
-            <h3 className="text-[clamp(44px,5vw,68px)] font-bold text-center ">Skills</h3>
+            <h3 className="text-[clamp(44px,5vw,68px)] font-bold text-center ">My Skills</h3>
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-6 lg:gap-8 2xl:gap-10 mt-10">
+              {
+                skills.map((skill, index) => (
+                  <SkillCard key={index} skill={skill}/>
+                ))
+              }
+            </div>
           </div>
         </section>
         {/* ======= Skills section ============ */}

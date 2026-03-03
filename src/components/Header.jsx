@@ -126,9 +126,10 @@ const Header = () => {
             </button>
           </div>
         </nav>
-        <div className="absolute top-[200%] left-1/2 -translate-x-1/2 opacity-40 -z-10">
-          <p
-            className="
+      </header>
+      <div className="absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 opacity-40 -z-100">
+        <p
+          className="
             text-[clamp(80px,12vw,200px)]
             font-bold
             tracking-[20px]
@@ -136,12 +137,11 @@ const Header = () => {
             animate-scale-rotate
             font-chakra
             "
-            style={{ WebkitTextStroke: "1px #8750f7" }}
-          >
-            Dilip
-          </p>
-        </div>
-      </header>
+          style={{ WebkitTextStroke: "1px #8750f7" }}
+        >
+          Dilip
+        </p>
+      </div>
       <div className="radial-gradient  md:h-screen w-full absolute left-0 top-0 z-[-2] opacity-[0.15]"></div>
     </>
   );
